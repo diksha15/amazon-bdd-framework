@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Amazon BDD Automation Suite" verbose="1" parallel="false">
+
+    <!-- Define test -->
+    <test name="Amazon Feature Tests">
+        <classes>
+            <!-- Runner class that runs all Cucumber feature files -->
+            <class name="runners.TestNGRunner"/>
+        </classes>
+    </test>
+
+</suite>

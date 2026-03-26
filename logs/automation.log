@@ -1,0 +1,384 @@
+2026-03-26 15:52:25 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 15:52:25 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 15:52:28 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 15:52:28 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 15:52:28 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 15:52:28 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 15:52:28 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 15:52:28 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 15:52:28 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 15:56:07 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 15:56:07 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 15:56:09 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 15:56:09 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 15:56:09 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 15:56:10 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 15:56:10 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 15:56:10 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 15:56:10 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 15:56:10 INFO  HomePage:16 - Typed 'iPhone 14' into element: By.id: twotabsearchtextbox
+2026-03-26 15:56:13 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 15:56:13 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 15:56:13 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 15:56:13 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 15:56:13 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 15:56:13 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 15:56:13 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 15:56:13 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 15:56:13 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 15:56:23 WARN  SearchResultsPage:20 - Product not found in search results: iPhone 14
+2026-03-26 15:58:19 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 15:58:19 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 15:58:27 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 15:58:27 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 15:58:27 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 15:58:27 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 15:58:27 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 15:58:28 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 15:58:28 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 15:58:28 INFO  HomePage:16 - Typed 'iPhone 14' into element: By.id: twotabsearchtextbox
+2026-03-26 15:58:29 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 15:58:34 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 15:58:34 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 15:58:34 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 15:58:34 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 15:58:34 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 15:58:34 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 15:58:34 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 15:58:34 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 15:58:44 WARN  SearchResultsPage:20 - Product not found in search results: iPhone 14
+2026-03-26 15:59:09 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 15:59:09 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 15:59:12 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 15:59:12 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 15:59:13 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 15:59:13 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 15:59:13 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 15:59:13 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 15:59:13 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 15:59:13 INFO  HomePage:16 - Typed 'iPhone 14' into element: By.id: twotabsearchtextbox
+2026-03-26 15:59:17 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 15:59:17 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 15:59:17 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 15:59:17 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 15:59:18 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 15:59:18 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 15:59:18 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 15:59:18 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 15:59:18 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:01:39 WARN  SearchResultsPage:20 - Product not found in search results: iPhone 14
+2026-03-26 16:01:56 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:01:56 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:01:59 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:01:59 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:01:59 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:01:59 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:02:00 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:02:01 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:02:01 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:02:01 INFO  HomePage:16 - Typed 'iPhone 14' into element: By.id: twotabsearchtextbox
+2026-03-26 16:02:05 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:02:05 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:02:05 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:02:05 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:02:06 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:02:06 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:02:06 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:02:06 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:02:06 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:02:06 INFO  SearchResultsPage:16 - Product found in search results: "iPhone 14"
+2026-03-26 16:02:06 INFO  SearchResultsPage:16 - Clicked on first product in search results
+2026-03-26 16:02:27 WARN  ProductPage:20 - Element not visible: By.id: productTitle
+2026-03-26 16:02:48 WARN  ProductPage:20 - Element not visible: By.id: imgTagWrapperId
+2026-03-26 16:03:08 WARN  ProductPage:20 - Element not visible: By.id: priceblock_ourprice
+2026-03-26 16:03:29 WARN  ProductPage:20 - Element not visible: By.id: add-to-cart-button
+2026-03-26 16:03:49 WARN  ProductPage:20 - Element not visible: By.id: buy-now-button
+2026-03-26 16:03:49 INFO  ProductPage:16 - Product Page UI validation -> Title: false, Image: false, Price: false, AddToCart: false, BuyNow: false
+2026-03-26 16:06:02 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:06:02 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:06:05 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:06:05 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:06:05 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:06:05 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:06:05 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:06:05 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:06:05 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:06:05 INFO  HomePage:16 - Typed 'iPhone 17' into element: By.id: twotabsearchtextbox
+2026-03-26 16:06:06 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Product found in search results: "iPhone 17"
+2026-03-26 16:06:08 INFO  SearchResultsPage:16 - Clicked on first product in search results
+2026-03-26 16:06:29 WARN  ProductPage:20 - Element not visible: By.id: productTitle
+2026-03-26 16:06:49 WARN  ProductPage:20 - Element not visible: By.id: imgTagWrapperId
+2026-03-26 16:07:10 WARN  ProductPage:20 - Element not visible: By.id: priceblock_ourprice
+2026-03-26 16:07:31 WARN  ProductPage:20 - Element not visible: By.id: add-to-cart-button
+2026-03-26 16:07:51 WARN  ProductPage:20 - Element not visible: By.id: buy-now-button
+2026-03-26 16:07:51 INFO  ProductPage:16 - Product Page UI validation -> Title: false, Image: false, Price: false, AddToCart: false, BuyNow: false
+2026-03-26 16:09:15 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:09:15 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:09:19 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:09:19 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:09:19 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:09:19 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:09:19 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:09:20 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:09:20 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:09:21 INFO  HomePage:16 - Typed 'iPhone 17' into element: By.id: twotabsearchtextbox
+2026-03-26 16:09:24 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:09:24 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:09:25 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:09:25 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:09:25 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:09:25 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:09:25 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:09:25 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:09:25 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:09:37 INFO  SearchResultsPage:16 - Product found in search results: "iPhone 17"
+2026-03-26 16:10:11 INFO  SearchResultsPage:16 - Clicked on first product in search results
+2026-03-26 16:13:04 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:13:04 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:13:08 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:13:08 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:13:08 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:13:08 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:13:08 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:13:08 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:13:08 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:13:08 INFO  HomePage:16 - Typed 'iPhone 17' into element: By.id: twotabsearchtextbox
+2026-03-26 16:13:11 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:13:11 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:13:12 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:13:12 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:13:12 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:13:12 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:13:13 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:13:13 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:13:13 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:13:13 INFO  SearchResultsPage:16 - Product found in search results: "iPhone 17"
+2026-03-26 16:13:13 INFO  SearchResultsPage:16 - Clicked first product using normal click
+2026-03-26 16:13:34 WARN  ProductPage:20 - Element not visible: By.id: productTitle
+2026-03-26 16:14:36 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:14:36 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:14:39 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:14:39 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:14:39 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:14:39 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:14:39 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:14:39 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:14:39 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:14:40 INFO  HomePage:16 - Typed 'Toy' into element: By.id: twotabsearchtextbox
+2026-03-26 16:14:46 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:14:46 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:14:46 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:14:47 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:14:47 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:14:47 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:14:47 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:14:47 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:14:47 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:14:47 INFO  SearchResultsPage:16 - Product found in search results: "Toy"
+2026-03-26 16:14:48 INFO  SearchResultsPage:16 - Clicked first product using normal click
+2026-03-26 16:15:09 WARN  ProductPage:20 - Element not visible: By.id: productTitle
+2026-03-26 16:15:29 WARN  ProductPage:20 - Element not visible: By.id: imgTagWrapperId
+2026-03-26 16:15:50 WARN  ProductPage:20 - Element not visible: By.id: priceblock_ourprice
+2026-03-26 16:16:10 WARN  ProductPage:20 - Element not visible: By.id: add-to-cart-button
+2026-03-26 16:16:31 WARN  ProductPage:20 - Element not visible: By.id: buy-now-button
+2026-03-26 16:16:31 INFO  ProductPage:16 - Product Page UI validation -> Title: false, Image: false, Price: false, AddToCart: false, BuyNow: false
+2026-03-26 16:18:13 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:18:13 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:18:19 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:18:19 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:18:19 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:18:19 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:18:19 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:18:19 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:18:19 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:18:20 INFO  HomePage:16 - Typed 'Toy' into element: By.id: twotabsearchtextbox
+2026-03-26 16:18:24 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:18:25 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:18:25 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:18:25 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:18:25 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:18:26 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:18:26 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:18:26 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:18:26 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:18:26 INFO  SearchResultsPage:16 - Product found in search results: "Toy"
+2026-03-26 16:18:27 INFO  SearchResultsPage:16 - Clicked first product using normal click
+2026-03-26 16:18:27 INFO  SearchResultsPage:16 - Switched to new tab: 7764DA3D276166C32763660EAFC608BF
+2026-03-26 16:18:31 INFO  ProductPage:16 - Element displayed: By.id: productTitle = true
+2026-03-26 16:18:32 INFO  ProductPage:16 - Element displayed: By.id: imgTagWrapperId = true
+2026-03-26 16:18:53 WARN  ProductPage:20 - Element not visible: By.id: priceblock_ourprice
+2026-03-26 16:18:53 INFO  ProductPage:16 - Element displayed: By.id: add-to-cart-button = true
+2026-03-26 16:18:53 INFO  ProductPage:16 - Element displayed: By.id: buy-now-button = true
+2026-03-26 16:18:53 INFO  ProductPage:16 - Product Page UI validation -> Title: true, Image: true, Price: false, AddToCart: true, BuyNow: true
+2026-03-26 16:23:54 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:23:54 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:24:01 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:24:02 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:24:02 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:24:02 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:24:02 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:24:03 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:24:03 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:24:03 INFO  HomePage:16 - Typed 'Toy' into element: By.id: twotabsearchtextbox
+2026-03-26 16:24:12 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:24:13 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:24:13 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:24:13 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:24:13 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:24:13 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:24:13 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:24:14 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:24:14 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:24:14 INFO  SearchResultsPage:16 - Product found in search results: "Toy"
+2026-03-26 16:24:16 INFO  SearchResultsPage:16 - Clicked first product using normal click
+2026-03-26 16:24:16 INFO  SearchResultsPage:16 - Switched to new tab: EC2E670707AAE8D6ED4F090365522842
+2026-03-26 16:24:24 INFO  ProductPage:16 - Element displayed: By.id: productTitle = true
+2026-03-26 16:24:24 INFO  ProductPage:16 - Element displayed: By.id: imgTagWrapperId = true
+2026-03-26 16:24:45 WARN  ProductPage:20 - Element not visible: By.id: div#corePriceDisplay_desktop_feature_div
+2026-03-26 16:24:45 INFO  ProductPage:16 - Element displayed: By.id: add-to-cart-button = true
+2026-03-26 16:24:45 INFO  ProductPage:16 - Element displayed: By.id: buy-now-button = true
+2026-03-26 16:24:45 INFO  ProductPage:16 - Product Page UI validation -> Title: true, Image: true, Price: false, AddToCart: true, BuyNow: true
+2026-03-26 16:25:32 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:25:32 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:25:37 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:25:37 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:25:37 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:25:37 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:25:37 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:25:37 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:25:37 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:25:39 INFO  HomePage:16 - Typed 'Toy' into element: By.id: twotabsearchtextbox
+2026-03-26 16:25:46 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:25:46 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:25:46 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:25:46 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:25:47 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:25:47 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:25:47 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:25:47 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:25:47 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:25:47 INFO  SearchResultsPage:16 - Product found in search results: "Toy"
+2026-03-26 16:25:49 INFO  SearchResultsPage:16 - Clicked first product using normal click
+2026-03-26 16:25:49 INFO  SearchResultsPage:16 - Switched to new tab: DBBA3678E10B1A3C623FE95CB96ACC1E
+2026-03-26 16:25:56 INFO  ProductPage:16 - Element displayed: By.id: productTitle = true
+2026-03-26 16:25:56 INFO  ProductPage:16 - Element displayed: By.id: imgTagWrapperId = true
+2026-03-26 16:25:56 INFO  ProductPage:16 - Element displayed: By.id: add-to-cart-button = true
+2026-03-26 16:25:56 INFO  ProductPage:16 - Element displayed: By.id: buy-now-button = true
+2026-03-26 16:25:56 INFO  ProductPage:16 - Product Page UI validation -> Title: true, Image: true, AddToCart: true, BuyNow: true
+2026-03-26 16:28:34 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:28:34 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:28:42 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:28:42 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:28:42 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:28:42 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:28:43 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:28:43 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:28:43 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:28:44 INFO  HomePage:16 - Typed 'Toy' into element: By.id: twotabsearchtextbox
+2026-03-26 16:28:50 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:28:51 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:28:51 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:28:52 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:28:52 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:28:53 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:28:54 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:28:54 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:28:54 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:28:55 INFO  SearchResultsPage:16 - Product found in search results: "Toy"
+2026-03-26 16:28:58 INFO  SearchResultsPage:16 - Clicked first product using normal click
+2026-03-26 16:28:58 INFO  SearchResultsPage:16 - Switched to new tab: 3B1EC114965F3191FF026FF2879CD1EA
+2026-03-26 16:29:05 INFO  ProductPage:16 - Element displayed: By.id: productTitle = true
+2026-03-26 16:29:05 INFO  ProductPage:16 - Element displayed: By.id: imgTagWrapperId = true
+2026-03-26 16:29:06 INFO  ProductPage:16 - Element displayed: By.id: add-to-cart-button = true
+2026-03-26 16:29:06 INFO  ProductPage:16 - Element displayed: By.id: buy-now-button = true
+2026-03-26 16:29:06 INFO  ProductPage:16 - Product Page UI validation -> Title: true, Image: true, AddToCart: true, BuyNow: true
+2026-03-26 16:29:58 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:29:58 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:30:04 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:30:04 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:30:04 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:30:04 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:30:04 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:30:04 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:30:04 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:30:05 INFO  HomePage:16 - Typed 'Toy' into element: By.id: twotabsearchtextbox
+2026-03-26 16:30:13 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:30:14 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:30:14 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:30:14 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:30:14 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:30:14 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:30:14 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:30:14 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:30:14 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:30:14 INFO  SearchResultsPage:16 - Product found in search results: "Toy"
+2026-03-26 16:30:19 INFO  SearchResultsPage:16 - Clicked first product using normal click
+2026-03-26 16:30:19 INFO  SearchResultsPage:16 - Switched to new tab: 31B0B9DC7B7C97D86A23CC1936047E0F
+2026-03-26 16:30:24 INFO  ProductPage:16 - Element displayed: By.id: productTitle = true
+2026-03-26 16:30:24 INFO  ProductPage:16 - Element displayed: By.id: imgTagWrapperId = true
+2026-03-26 16:30:25 INFO  ProductPage:16 - Element displayed: By.id: add-to-cart-button = true
+2026-03-26 16:30:25 INFO  ProductPage:16 - Element displayed: By.id: buy-now-button = true
+2026-03-26 16:30:25 INFO  ProductPage:16 - Product Page UI validation -> Title: true, Image: true, AddToCart: true, BuyNow: true
+2026-03-26 16:34:05 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:34:05 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:34:10 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:34:10 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:34:10 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:34:10 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:34:11 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:34:11 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:34:11 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:34:13 INFO  HomePage:16 - Typed 'Toy' into element: By.id: twotabsearchtextbox
+2026-03-26 16:34:18 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:34:21 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:34:22 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:34:22 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:34:23 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:34:23 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:34:23 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:34:23 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:34:23 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:34:24 INFO  SearchResultsPage:16 - Product found in search results: "Toy"
+2026-03-26 16:34:26 INFO  SearchResultsPage:16 - Clicked first product using normal click
+2026-03-26 16:34:26 INFO  SearchResultsPage:16 - Switched to new tab: 992B84370D1E375C90943ACF0EBDC783
+2026-03-26 16:34:29 INFO  ProductPage:16 - Element displayed: By.id: productTitle = true
+2026-03-26 16:34:29 INFO  ProductPage:16 - Element displayed: By.id: imgTagWrapperId = true
+2026-03-26 16:34:29 INFO  ProductPage:16 - Element displayed: By.id: add-to-cart-button = true
+2026-03-26 16:34:30 INFO  ProductPage:16 - Element displayed: By.id: buy-now-button = true
+2026-03-26 16:34:30 INFO  ProductPage:16 - Product Page UI validation -> Title: true, Image: true, AddToCart: true, BuyNow: true
+2026-03-26 16:45:38 INFO  HomePage:16 - Navigated to URL: https://www.amazon.in
+2026-03-26 16:45:38 INFO  HomePage:16 - Opened Amazon home page
+2026-03-26 16:45:41 INFO  HomePage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:45:41 INFO  HomePage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:45:41 INFO  HomePage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:45:41 INFO  HomePage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:45:41 INFO  HomePage:16 - Element displayed: By.id: nav-link-accountList = true
+2026-03-26 16:45:42 INFO  HomePage:16 - Element displayed: By.linkText: Today's Deals = true
+2026-03-26 16:45:42 INFO  HomePage:16 - Homepage validation -> Logo: true, SearchBox: true, Cart: true, AccountMenu: true, Deals: true
+2026-03-26 16:45:42 INFO  HomePage:16 - Typed 'Toy' into element: By.id: twotabsearchtextbox
+2026-03-26 16:45:46 INFO  HomePage:16 - Clicked on element: By.id: nav-search-submit-button
+2026-03-26 16:45:46 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-logo-sprites = true
+2026-03-26 16:45:47 INFO  SearchResultsPage:16 - Element displayed: By.id: twotabsearchtextbox = true
+2026-03-26 16:45:47 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-search-submit-button = true
+2026-03-26 16:45:47 INFO  SearchResultsPage:16 - Element displayed: By.cssSelector: div.s-main-slot div[data-component-type='s-search-result'] = true
+2026-03-26 16:45:47 INFO  SearchResultsPage:16 - Element displayed: By.id: s-refinements = true
+2026-03-26 16:45:48 INFO  SearchResultsPage:16 - Element displayed: By.id: s-result-sort-select = true
+2026-03-26 16:45:48 INFO  SearchResultsPage:16 - Element displayed: By.id: nav-cart = true
+2026-03-26 16:45:48 INFO  SearchResultsPage:16 - Search Results Page UI validation -> Logo: true, SearchBox: true, SearchButton: true, Results: true, Filters: true, SortBy: true, CartIcon: true
+2026-03-26 16:45:48 INFO  SearchResultsPage:16 - Product found in search results: "Toy"
+2026-03-26 16:45:50 INFO  SearchResultsPage:16 - Clicked first product using normal click
+2026-03-26 16:45:50 INFO  SearchResultsPage:16 - Switched to new tab: 2B700ADD9F89252EFA2C3703C2063CBE
+2026-03-26 16:45:53 INFO  ProductPage:16 - Element displayed: By.id: productTitle = true
+2026-03-26 16:45:54 INFO  ProductPage:16 - Element displayed: By.id: imgTagWrapperId = true
+2026-03-26 16:45:54 INFO  ProductPage:16 - Element displayed: By.id: add-to-cart-button = true
+2026-03-26 16:45:54 INFO  ProductPage:16 - Element displayed: By.id: buy-now-button = true
+2026-03-26 16:45:54 INFO  ProductPage:16 - Product Page UI validation -> Title: true, Image: true, AddToCart: true, BuyNow: true
