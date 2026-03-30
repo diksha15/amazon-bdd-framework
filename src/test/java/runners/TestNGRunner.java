@@ -5,19 +5,18 @@ import io.cucumber.testng.CucumberOptions;
 import org.testng.annotations.DataProvider;
 
 @CucumberOptions(
-        features = "src/test/resources/features",   // Path to feature files
-        glue = {"stepdefinitions"},                 // Step definitions package
+        features = "src/test/resources/features",
+        glue = {"stepdefinitions"},
         plugin = {
                 "pretty",
-                "html:target/cucumber-report.html",
                 "json:target/cucumber.json",
+                "io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"
         },
-        monochrome = true,                          // Clean console output
-        publish = false                             // Disable cucumber publish
+        monochrome = true,
+        publish = false
 )
 public class TestNGRunner extends AbstractTestNGCucumberTests {
 
-    // ✅ Enable Parallel Execution (Optional but recommended)
     @Override
     @DataProvider(parallel = true)
     public Object[][] scenarios() {
